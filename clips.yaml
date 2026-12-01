@@ -1,0 +1,9 @@
+# step = keep every Nth video frame; passes = whole frame plus tile sizes (px) used when auto-labelling;
+# eval_far was added under rule 4 (the given eval clip has no vehicle beyond 40 m).
+clips:
+  train_A:  {role: train, pexels_id: 8968356,  scene: "highway interchange, high top-down",       step: 8, passes: "full,640,320"}
+  train_B:  {role: train, pexels_id: 5382494,  scene: "road seen obliquely, light traffic",       step: 6, passes: "full,1280,640"}
+  train_C:  {role: train, pexels_id: 8457857,  scene: "highway, camera tilts up to horizon",      step: 6, passes: "full,1280,640"}
+  train_D:  {role: train, pexels_id: 3405804,  scene: "urban intersection, top-down, climbing",   step: 8, passes: "full,1280,640"}
+  eval:     {role: eval,  pexels_id: 32179597, scene: "city road, low top-down, portrait",        step: 3, passes: "full,1280"}
+  eval_far: {role: eval,  pexels_id: 4404160,  scene: "motorway interchange from high up, oblique", step: 4, passes: "full,1280,640"}

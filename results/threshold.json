@@ -1,0 +1,7 @@
+{
+ "conf": 0.35,
+ "imgsz": 1920,
+ "chosen_on": "validation part of training clips",
+ "criterion": "mean F1 of the two distance bands",
+ "reviewed_only": true
+}

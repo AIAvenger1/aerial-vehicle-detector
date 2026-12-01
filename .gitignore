@@ -1,0 +1,10 @@
+# large or regenerable: rebuilt by the scripts in src/
+data/
+outputs/
+logs/
+runs/
+.venv/
+__pycache__/
+# teacher weights, downloaded automatically into the repo root (final detector weights live in weights/)
+/*.pt
+/*.ts

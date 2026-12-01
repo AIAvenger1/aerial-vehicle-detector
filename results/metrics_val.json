@@ -1,0 +1,56 @@
+{
+ "conf": 0.35,
+ "imgsz": 1920,
+ "metrics": {
+  "0-200m": {
+   "gt": 198,
+   "tp": 154,
+   "fp": 22,
+   "fn": 44,
+   "detection_rate": 0.7777777777777778,
+   "precision": 0.875,
+   "false_alarms_per_min": 353.21821036106746,
+   "false_alarms_brief_formula": 94.28571428571429,
+   "ttfd_median_s": 0.0,
+   "ttfd_mean_s": 0.03336666666666677,
+   "tracks": 37,
+   "tracks_never_detected": 5,
+   "ap50": 0.8386594758497542,
+   "f1": 0.823529411764706
+  },
+  "200-400m": {
+   "gt": 161,
+   "tp": 124,
+   "fp": 28,
+   "fn": 37,
+   "detection_rate": 0.7701863354037267,
+   "precision": 0.8157894736842105,
+   "false_alarms_per_min": 449.5504495504495,
+   "false_alarms_brief_formula": 120.0,
+   "ttfd_median_s": 0.0,
+   "ttfd_mean_s": 0.1868533333333339,
+   "tracks": 11,
+   "tracks_never_detected": 1,
+   "ap50": 0.8135759454199377,
+   "f1": 0.7923322683706071
+  },
+  "both": {
+   "gt": 359,
+   "tp": 278,
+   "fp": 50,
+   "fn": 81,
+   "detection_rate": 0.7743732590529248,
+   "precision": 0.8475609756097561,
+   "false_alarms_per_min": 802.768659911517,
+   "false_alarms_brief_formula": 214.28571428571428,
+   "ttfd_median_s": 0.0,
+   "ttfd_mean_s": 0.06991111111111133,
+   "tracks": 48,
+   "tracks_never_detected": 6,
+   "ap50": 0.8251081776851591,
+   "f1": 0.8093158660844251
+  },
+  "_frames": 14,
+  "_minutes": 0.06228444444444445
+ }
+}
